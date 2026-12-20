@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/ganttmaker-banner.svg" alt="Gantt Chart Maker" width="100%" />
+  <img src="assets/project-house-research-hero.webp" alt="Gantt Chart Maker" width="100%" />
 </p>
 
 # Gantt Chart Maker
